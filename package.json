@@ -12,8 +12,8 @@
   },
   "scripts": {
     "dev": "concurrently -n web,api \"npm run dev -w @embassy-precheck/web\" \"npm run start:dev -w @embassy-precheck/api\"",
-    "lint": "npm run lint -ws",
-    "typecheck": "npm run typecheck -ws",
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
