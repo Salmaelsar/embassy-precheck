@@ -30,3 +30,4 @@ embassy-precheck/
 │   └── shared/       # @embassy-precheck/shared
 └── package.json
 ```
+# embassy-precheck
